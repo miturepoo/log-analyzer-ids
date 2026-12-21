@@ -1,0 +1,12 @@
+Dec 21 10:01:12 server sshd[1001]: Accepted password for rahul from 10.0.0.5 port 50221 ssh2
+Dec 21 10:05:44 server sshd[1002]: Accepted password for priya from 10.0.0.8 port 50310 ssh2
+Dec 21 10:15:32 server sshd[1010]: Failed password for root from 192.168.1.50 port 40001 ssh2
+Dec 21 10:15:35 server sshd[1011]: Failed password for admin from 192.168.1.50 port 40002 ssh2
+Dec 21 10:15:38 server sshd[1012]: Failed password for root from 192.168.1.50 port 40003 ssh2
+Dec 21 10:15:41 server sshd[1013]: Failed password for test from 192.168.1.50 port 40004 ssh2
+Dec 21 10:15:44 server sshd[1014]: Failed password for root from 192.168.1.50 port 40005 ssh2
+Dec 21 10:15:47 server sshd[1015]: Failed password for admin from 192.168.1.50 port 40006 ssh2
+Dec 21 10:15:50 server sshd[1016]: Failed password for root from 192.168.1.50 port 40007 ssh2
+Dec 21 10:20:10 server sshd[1020]: Failed password for rahul from 10.0.0.5 port 50400 ssh2
+Dec 21 10:20:25 server sshd[1021]: Accepted password for rahul from 10.0.0.5 port 50401 ssh2
+Dec 21 10:30:00 server sshd[1030]: Accepted password for admin from 192.168.1.50 port 40100 ssh2
