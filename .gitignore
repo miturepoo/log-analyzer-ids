@@ -223,3 +223,5 @@ __marimo__/
 .streamlit/secrets.toml
 # Keep the sample log for demo
 !data/sample_auth.log
+# Local database
+*.db
