@@ -5,7 +5,7 @@ import sys
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
 
 from parser import parse_file
-from detector import detect_brute_force
+from detector import detect_brute_force, detect_success_after_failures
 from database import init_db, clear_all, save_events, save_alerts
 from alerts import send_alerts
 
@@ -21,8 +21,9 @@ def run_pipeline(log_file=LOG_FILE):
     events = parse_file(log_file)
     print(f"[1/4] Parsed {len(events)} events")
 
-    # 3. Suspicious activity dhundo
+    # 3. Suspicious activity dhundo (dono rules chalao)
     alerts = detect_brute_force(events)
+    alerts += detect_success_after_failures(events)
     print(f"[2/4] Detected {len(alerts)} alert(s)")
 
     # 4. Database me save karo
