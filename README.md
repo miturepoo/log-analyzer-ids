@@ -4,7 +4,9 @@
 ![Python](https://img.shields.io/badge/python-3.12+-blue)
 
 A mini **SOC (Security Operations Center)** tool built with Python. It reads server authentication logs, detects suspicious activity such as brute-force attacks, raises alerts, and shows everything on an interactive dashboard.
+## Dashboard preview
 
+![Dashboard](docs/dashboard.png)
 ## How it works
 
 ```
